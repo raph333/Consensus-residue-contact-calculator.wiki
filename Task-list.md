@@ -6,6 +6,8 @@
 
 * add help message to runall.sh
 
+* write stout of runall.sh to file
+
 * add general description to all scripts
 
 * add date and author to scripts
