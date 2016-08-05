@@ -6,8 +6,6 @@
 
 * add help message to runall.sh
 
-* write stout of runall.sh to file
-
 * add general description to all scripts
 
 * add date and author to scripts
@@ -25,5 +23,7 @@
 
 * automate retrieval of SIFTS-file and PDB-files from internet
 
-* check software requirements (else, state in the documentation)
+* write stdout of runall.sh to file
+
+* check software for R as well (else, state in the documentation)
 
