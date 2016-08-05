@@ -8,7 +8,7 @@
 
 * add general description to all scripts
 
-* add date and author
+* add date and author to scripts
 
 * check which license to use
 
