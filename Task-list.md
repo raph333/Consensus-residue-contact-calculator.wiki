@@ -1,13 +1,19 @@
-# Tasks left to do
+# Priority:
 
 * expand automatic report: links to documentation and papers
 
 * documentation, README
 
-* pass input files as arguments to runall script
+* add help message to runall.sh
+
+* add general description to all scripts
+
+* add date and author
+
+* check which license to use
 
 
-optional:
+# Optional:
 
 * incorporate automatic generation of reference alignment into pipeline (see branch 'combine').
 
