@@ -4,7 +4,7 @@
 
 * documentation, README
 
-* add help message to runall.sh
+* optimize help messages
 
 * add general description to all scripts
 
