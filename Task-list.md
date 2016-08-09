@@ -1,7 +1,5 @@
 # Priority:
 
-* make PDB-ID and Pfam-ID case-insensitive
-
 * exclude hydrogen atoms from analysis (if present)
 
 * refine README.md
@@ -16,6 +14,8 @@
 
 
 # Optional:
+
+* make PDB-ID and Pfam-ID case-insensitive
 
 * incorporate automatic generation of reference alignment into pipeline (see branch 'combine').
 
