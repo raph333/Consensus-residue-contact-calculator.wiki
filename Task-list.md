@@ -1,12 +1,10 @@
 # Priority:
 
-* expand automatic report: links to documentation and papers
-
 * make PDB-ID and Pfam-ID case-insensitive
 
 * exclude hydrogen atoms from analysis (if present)
 
-* documentation, README
+* refine README.md
 
 * optimize help messages
 
@@ -29,5 +27,6 @@
 
 * write stdout of runall.sh to file
 
-* check software for R as well (else, state in the documentation)
+* check software for R as well
 
+* write extensive documentation
