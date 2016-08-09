@@ -2,6 +2,8 @@
 
 * expand automatic report: links to documentation and papers
 
+* make PDB-ID and Pfam-ID case-insensitive
+
 * documentation, README
 
 * optimize help messages
