@@ -4,6 +4,8 @@
 
 * make PDB-ID and Pfam-ID case-insensitive
 
+* exclude hydrogen atoms from analysis (if present)
+
 * documentation, README
 
 * optimize help messages
