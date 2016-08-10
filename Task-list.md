@@ -1,7 +1,5 @@
 # Priority:
 
-* exclude hydrogen atoms from analysis (if present)
-
 * refine README.md
 
 * optimize help messages
