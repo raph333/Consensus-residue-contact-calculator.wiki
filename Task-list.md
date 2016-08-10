@@ -4,7 +4,7 @@
 
 * optimize help messages
 
-* add general description to all scripts
+* add general description to R scripts
 
 * add date and author to scripts
 
