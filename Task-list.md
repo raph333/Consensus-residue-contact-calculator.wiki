@@ -1,5 +1,7 @@
 # Priority:
 
+* convert 'data' into 'test_data'
+
 * refine README.md
 
 * optimize help messages
