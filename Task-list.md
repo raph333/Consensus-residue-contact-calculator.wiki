@@ -6,10 +6,6 @@
 
 * optimize help messages
 
-* add date and author to scripts
-
-* check which license to use
-
 
 # Optional:
 
