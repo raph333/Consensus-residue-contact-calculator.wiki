@@ -6,8 +6,6 @@
 
 * optimize help messages
 
-* add general description to R scripts
-
 * add date and author to scripts
 
 * check which license to use
