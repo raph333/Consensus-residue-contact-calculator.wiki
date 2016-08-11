@@ -2,7 +2,7 @@
 
 * refine README.md
 
-* optimize help messages
+* optimize help messages, stout and in-script comments
 
 
 # Optional:
